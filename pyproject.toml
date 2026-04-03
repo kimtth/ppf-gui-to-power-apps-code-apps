@@ -1,0 +1,7 @@
+[project]
+name = "ppf-migrate-gui-to-power-apps-code-apps"
+version = "0.1.0"
+description = "Migrating a PySide6 desktop GUI app to a Power Apps Code App"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []

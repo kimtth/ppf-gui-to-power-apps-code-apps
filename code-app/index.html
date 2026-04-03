@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Report - Currency Converter</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-header">
+        <h1>Expense Report Calculator</h1>
+        <p class="subtitle">Multi-currency expense conversion to USD</p>
+      </header>
+
+      <main class="app-main">
+        <!-- File Upload Section -->
+        <section class="upload-section">
+          <div class="upload-group">
+            <label for="expense-file">Expenses CSV</label>
+            <input type="file" id="expense-file" accept=".csv" />
+          </div>
+          <div class="upload-group">
+            <label for="rate-file">Exchange Rates CSV</label>
+            <input type="file" id="rate-file" accept=".csv" />
+          </div>
+          <div class="upload-group year-select">
+            <label for="fiscal-year">Year</label>
+            <select id="fiscal-year"></select>
+          </div>
+          <button id="calculate-btn" class="btn-primary" disabled>Calculate</button>
+        </section>
+
+        <!-- Status Messages -->
+        <div id="status" class="status-area"></div>
+
+        <!-- Results -->
+        <section id="result-section" class="result-section" hidden>
+          <h2>Expense Summary</h2>
+          <div id="summary" class="summary-cards"></div>
+          <div class="table-wrapper">
+            <table id="expense-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Category</th>
+                  <th>Description</th>
+                  <th class="num">Amount</th>
+                  <th>Currency</th>
+                  <th class="num">Rate</th>
+                  <th class="num">USD Amount</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <p>Demo app — Expense Report Currency Converter</p>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

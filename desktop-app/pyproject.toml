@@ -1,0 +1,9 @@
+[project]
+name = "expense-report-desktop"
+version = "0.1.0"
+description = "Expense Report Currency Converter - PySide6 Desktop App"
+readme = "../README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pyside6>=6.6",
+]

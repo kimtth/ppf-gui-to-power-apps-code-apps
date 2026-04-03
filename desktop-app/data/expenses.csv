@@ -1,0 +1,18 @@
+date,category,description,amount,currency
+2025/01/10,Travel,Flight to London,1250.00,GBP
+2025/01/15,Meals,Client dinner in Paris,185.50,EUR
+2025/02/03,Office,Software subscription,99.00,USD
+2025/02/20,Travel,Train Berlin to Munich,89.00,EUR
+2025/03/05,Meals,Team lunch,42.50,USD
+2025/03/18,Travel,Hotel in Tokyo,28000,JPY
+2025/04/02,Office,Printer supplies,65.00,EUR
+2025/04/15,Travel,Taxi in London,45.00,GBP
+2025/05/10,Meals,Conference catering,320.00,USD
+2025/06/01,Travel,Flight to Tokyo,185000,JPY
+2025/06/22,Office,Stationery,35.50,EUR
+2025/07/08,Travel,Car rental in Frankfurt,210.00,EUR
+2025/08/14,Meals,Client meeting lunch,78.00,GBP
+2025/09/03,Office,Cloud hosting,150.00,USD
+2025/10/20,Travel,Hotel in Paris,290.00,EUR
+2025/11/05,Meals,Year-end dinner,125.00,GBP
+2025/12/15,Office,Annual license renewal,499.00,USD
